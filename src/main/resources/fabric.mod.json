@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "bytecompanion",
+  "version": "${version}",
+  "name": "Чепушило — AI Companion",
+  "description": "Человекообразный компаньон BYTE для Minecraft 1.21.1 Fabric.",
+  "authors": ["ByteCompanion"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.bytecompanion.ByteCompanionMod"],
+    "client": ["com.bytecompanion.client.ByteCompanionClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
